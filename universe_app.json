@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-28",
+ "asof": "2026-12-05",
  "IN": [
   {
    "sym": "360ONE.NS",
@@ -1009,11 +1009,6 @@
   {
    "sym": "HEGAM.NS",
    "name": "HEG Advanced Materials Ltd.",
-   "ind": "Capital Goods"
-  },
-  {
-   "sym": "HEGRAPHITE.NS",
-   "name": "HEG Ltd.",
    "ind": "Capital Goods"
   },
   {
