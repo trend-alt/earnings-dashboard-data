@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-26",
+ "asof": "2027-01-02",
  "IN": [
   {
    "sym": "360ONE.NS",
@@ -722,6 +722,11 @@
    "ind": "Consumer Services"
   },
   {
+   "sym": "DHOOTTRANS.NS",
+   "name": "Dhoot Transmission Ltd.",
+   "ind": "Automobile and Auto Components"
+  },
+  {
    "sym": "DIVISLAB.NS",
    "name": "Divi's Laboratories Ltd.",
    "ind": "Healthcare"
@@ -1005,11 +1010,6 @@
    "sym": "HDFCLIFE.NS",
    "name": "HDFC Life Insurance Company Ltd.",
    "ind": "Financial Services"
-  },
-  {
-   "sym": "HEGAM.NS",
-   "name": "HEG Advanced Materials Ltd.",
-   "ind": "Capital Goods"
   },
   {
    "sym": "HFCL.NS",
